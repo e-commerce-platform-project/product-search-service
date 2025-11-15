@@ -1,0 +1,11 @@
+server:
+  port: 0
+
+spring:
+  application:
+    name: PRODUCT-SEARCH-SERVICE
+
+  elasticsearch:
+    uris: http://localhost:9200
+    username: elastic
+    password: elastic
